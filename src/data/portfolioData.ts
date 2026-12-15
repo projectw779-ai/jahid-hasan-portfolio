@@ -164,7 +164,7 @@ export const DREAMS_PARAGRAPHS = [
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 'personal-parliament',
-    src: '/assets/aistudio/j1_2169964e.jpeg',
+    src: './assets/aistudio/j1_2169964e.jpeg',
     alt: 'Md. Zahid Hasan in formal attire on the steps of Jatiya Sangsad Bhaban',
     caption: 'At the National Parliament Complex — dressed in formal legal attire during an academic visit.',
     category: 'My Personal Moments',
@@ -173,7 +173,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'personal-library',
-    src: '/assets/aistudio/j3_ad1adf6a.jpeg',
+    src: './assets/aistudio/j3_ad1adf6a.jpeg',
     alt: 'Md. Zahid Hasan standing inside the circular law and parliament library',
     caption: 'Inside the circular library surrounded by legislative volumes and reference archives.',
     category: 'My Personal Moments',
@@ -182,7 +182,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'personal-formal',
-    src: '/assets/aistudio/j2_c3a61a15.jpeg',
+    src: './assets/aistudio/j2_c3a61a15.jpeg',
     alt: 'Formal portrait of Md. Zahid Hasan wearing a black blazer and Daffodil International University ID lanyard',
     caption: 'Formal academic portrait representing the Department of Law, Daffodil International University.',
     category: 'My Personal Moments',
@@ -191,7 +191,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'personal-lawn',
-    src: '/assets/aistudio/jm_c35570cd.jpeg',
+    src: './assets/aistudio/jm_c35570cd.jpeg',
     alt: 'Md. Zahid Hasan outdoors on a green lawn in a charcoal blazer',
     caption: 'A bright afternoon outdoors in smart formal wear.',
     category: 'My Personal Moments',
@@ -200,7 +200,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'diu-campus-aerial',
-    src: '/assets/aistudio/u2_d66e30ff.jpeg',
+    src: './assets/aistudio/u2_d66e30ff.jpeg',
     alt: 'Aerial panoramic view of Daffodil International University Smart City campus in Ashulia, Savar',
     caption: 'Daffodil International University — Daffodil Smart City campus in Ashulia, Savar.',
     category: 'Daffodil International University',
@@ -209,7 +209,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'diu-surroundings',
-    src: '/assets/aistudio/u1_00b9da8c.jpeg',
+    src: './assets/aistudio/u1_00b9da8c.jpeg',
     alt: 'Scenic view overlooking greenery and campus surroundings at Ashulia',
     caption: 'View overlooking the greenery and surroundings around the university area in Ashulia.',
     category: 'Daffodil International University',
@@ -218,7 +218,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'group-parliament-banner',
-    src: '/assets/aistudio/gp_3_5a8a6663.jpeg',
+    src: './assets/aistudio/gp_3_5a8a6663.jpeg',
     alt: 'Daffodil International University Department of Law students holding the Inside Parliament Academic Industry Visit banner',
     caption: 'Department of Law cohort during the "Inside Parliament: Exploring the Law Making Process" academic visit.',
     category: 'Friends & Group Memories',
@@ -227,7 +227,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'group-lakeside',
-    src: '/assets/aistudio/gp2_2de5159b.jpeg',
+    src: './assets/aistudio/gp2_2de5159b.jpeg',
     alt: 'Law classmates and faculty standing together by the lakeside in front of Jatiya Sangsad Bhaban',
     caption: 'With faculty members and fellow Law students beside the Parliament lakeside.',
     category: 'Friends & Group Memories',
@@ -236,7 +236,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'group-courtyard',
-    src: '/assets/aistudio/gp1_5b25d0fa.jpeg',
+    src: './assets/aistudio/gp1_5b25d0fa.jpeg',
     alt: 'Group photograph of Md. Zahid Hasan with Department of Law classmates and teachers in formal suits',
     caption: 'Classmates and respected faculty gathered together during our Department of Law academic tour.',
     category: 'Friends & Group Memories',

@@ -59,7 +59,7 @@ export function DreamsSection() {
             <figure className="w-full max-w-[340px] bg-[#091B33] p-2.5 rounded-lg border border-[#B68D40]/40">
               <div className="aspect-[3/4] w-full overflow-hidden rounded-sm bg-slate-900">
                 <img
-                  src="/assets/aistudio/j2_c3a61a15.jpeg"
+                  src="./assets/aistudio/j2_c3a61a15.jpeg"
                   alt="Md. Zahid Hasan wearing formal blazer and tie"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-top"

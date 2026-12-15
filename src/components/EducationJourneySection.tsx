@@ -130,7 +130,7 @@ export function EducationJourneySection() {
                   style={{ aspectRatio: '1600 / 740' }}
                 >
                   <img
-                    src="/assets/aistudio/gp_3_5a8a6663.jpeg"
+                    src="./assets/aistudio/gp_3_5a8a6663.jpeg"
                     alt="Department of Law students during the Inside Parliament Academic Industry Visit"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover"

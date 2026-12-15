@@ -6,21 +6,21 @@ const OVERVIEW_CARDS = [
     title: 'ABOUT ME',
     subtitle: 'Personal Background & Academic Profile',
     href: '#about',
-    image: '/assets/aistudio/j3_ad1adf6a.jpeg',
+    image: './assets/aistudio/j3_ad1adf6a.jpeg',
     alt: 'Md. Zahid Hasan inside the circular law library',
   },
   {
     title: 'ACADEMIC JOURNEY',
     subtitle: 'Education, Learning & Interests',
     href: '#journey',
-    image: '/assets/aistudio/gp1_5b25d0fa.jpeg',
+    image: './assets/aistudio/gp1_5b25d0fa.jpeg',
     alt: 'Md. Zahid Hasan with Department of Law classmates and faculty',
   },
   {
     title: 'DREAMS',
     subtitle: 'Legal Aspirations & Core Values',
     href: '#dreams',
-    image: '/assets/aistudio/j2_c3a61a15.jpeg',
+    image: './assets/aistudio/j2_c3a61a15.jpeg',
     alt: 'Formal portrait of Md. Zahid Hasan in law attire',
   },
 ];
@@ -87,7 +87,7 @@ export function HeroSection() {
               <figure className="w-full max-w-[340px] sm:max-w-[360px] bg-[#091B33] p-2.5 rounded-lg border border-[#B68D40]/40 shadow-xl">
                 <div className="aspect-[3/4] w-full overflow-hidden rounded-sm bg-slate-900">
                   <img
-                    src="/assets/aistudio/j1_2169964e.jpeg"
+                    src="./assets/aistudio/j1_2169964e.jpeg"
                     alt="Md. Zahid Hasan standing on the steps of Jatiya Sangsad Bhaban in formal suit"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-top"

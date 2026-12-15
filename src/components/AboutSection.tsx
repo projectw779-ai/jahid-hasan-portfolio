@@ -21,7 +21,7 @@ export function AboutSection() {
             <figure className="max-w-sm mx-auto lg:mx-0 bg-slate-50 p-2.5 rounded-lg border border-slate-200">
               <div className="aspect-[9/14] w-full overflow-hidden rounded-sm bg-slate-100">
                 <img
-                  src="/assets/aistudio/j3_ad1adf6a.jpeg"
+                  src="./assets/aistudio/j3_ad1adf6a.jpeg"
                   alt="Md. Zahid Hasan standing inside the circular library"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-top"

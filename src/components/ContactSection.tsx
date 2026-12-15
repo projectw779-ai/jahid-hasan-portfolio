@@ -135,7 +135,7 @@ export function ContactSection() {
               style={{ aspectRatio: '985 / 523' }}
             >
               <img
-                src="/assets/aistudio/u2_d66e30ff.jpeg"
+                src="./assets/aistudio/u2_d66e30ff.jpeg"
                 alt="Aerial view of Daffodil International University Smart City Campus"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
@@ -152,7 +152,7 @@ export function ContactSection() {
               style={{ aspectRatio: '985 / 523' }}
             >
               <img
-                src="/assets/aistudio/u1_00b9da8c.jpeg"
+                src="./assets/aistudio/u1_00b9da8c.jpeg"
                 alt="Campus surroundings and greenery in Ashulia, Savar"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
